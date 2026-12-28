@@ -1,3 +1,14 @@
-build/
-dist/
 node_modules/
+build/
+tmp/
+__pycache__/
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
+*.wasm
+*.log
+log.html
+.DS_Store
+/poly.local.toml
